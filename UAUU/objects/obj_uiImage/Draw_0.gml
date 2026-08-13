@@ -1,7 +1,20 @@
 draw_set_color(color);
 
-if(!sprite_exists(image))
-    exit;
+if (type == 0 || type == 4)
+{
+    if (!sprite_exists(image))
+        exit;
+}
+else if (type == 1)
+{
+    if (!background_exists(image))
+        exit;
+}
+else if (type == 2)
+{
+    if (!surface_exists(image))
+        exit;
+}
     
 if (type == 0)
 {

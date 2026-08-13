@@ -1,3 +1,8 @@
+
+//debug
+show_debug_message("Quick Match: fighter-select room created");
+
+
 global.IDselected = -1;
 global.GAME_SPEED = 12;
 global.SAVE_SPEED = 12;

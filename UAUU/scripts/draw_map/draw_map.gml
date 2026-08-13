@@ -9,7 +9,15 @@ function draw_map() {
 	draw_clear_alpha(c_black,1);
 
 	draw_set_color_write_enable(1,1,1,0);
-	draw_background(global.bck_minimap,0,0);
+//  draw_background(global.bck_minimap,0,0);
+	if (surface_exists(global.mapsurf))
+	{
+	    draw_surface(global.mapsurf, 0, 0);
+	}
+	else
+	{
+	    draw_clear_alpha(c_black, 1);
+	}
 	draw_set_alpha(1);
 	if(global.mapSelected != -1)
 	    if(global.mapOVERLAY[global.mapSelected] != noone)

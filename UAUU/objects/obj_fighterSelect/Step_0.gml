@@ -18,7 +18,10 @@ if (regen == 1)
     var WS = global.WSCALE;
     var HS = global.HSCALE;
     
-    scr_generate_map(256, 64, -.65, 0.3, 0.08, false);
+	show_debug_message("Quick Match: map generation starting");
+	scr_generate_map(256, 64, -.65, 0.3, 0.08, false);
+	show_debug_message("Quick Match: map generation complete");
+	
     regen = 0;
     with(obj_uiWindow)
     {
