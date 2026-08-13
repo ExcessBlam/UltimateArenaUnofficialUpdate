@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ui_lerp_filter",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ui_lerp_filter",
+  "parent":{
+    "name":"zui",
+    "path":"folders/Scripts/zui.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

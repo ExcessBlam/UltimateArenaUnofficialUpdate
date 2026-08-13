@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ui_restart",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ui_restart",
+  "parent":{
+    "name":"zui",
+    "path":"folders/Scripts/zui.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

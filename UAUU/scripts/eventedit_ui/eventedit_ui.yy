@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"eventedit_ui",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"eventedit_ui",
+  "parent":{
+    "name":"ui",
+    "path":"folders/Scripts/ui.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

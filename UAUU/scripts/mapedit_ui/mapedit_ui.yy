@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"mapedit_ui",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"mapedit_ui",
+  "parent":{
+    "name":"ui",
+    "path":"folders/Scripts/ui.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

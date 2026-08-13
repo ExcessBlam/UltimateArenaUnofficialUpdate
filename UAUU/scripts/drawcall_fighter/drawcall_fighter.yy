@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"drawcall_fighter",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"drawcall_fighter",
+  "parent":{
+    "name":"ui",
+    "path":"folders/Scripts/ui.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

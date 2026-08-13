@@ -1,0 +1,185 @@
+section[59] = "";
+section[0] = "eat";
+section[1] = "drink";
+section[2] = "bathe";
+section[3] = "make_wspear";
+section[4] = "make_wbow";
+section[5] = "make_medkit";
+section[6] = "make_trap";
+section[7] = "use_medkit";
+section[8] = "set_trap";
+section[9] = "place_mine";
+section[10] = "disarm_mine";
+section[11] = "group_up";
+section[12] = "end_group";
+section[13] = "think";
+section[14] = "think_rare";
+section[15] = "kill_unarmed";
+section[16] = "kill_unarmed_insane";
+section[17] = "kill_wspear";
+section[18] = "kill_wspear_insane";
+section[19] = "kill_wspear_fail";
+section[20] = "kill_sspear";
+section[21] = "kill_sspear_insane";
+section[22] = "kill_sspear_fail";
+section[23] = "kill_wbow";
+section[24] = "kill_wbow_insane";
+section[25] = "kill_wbow_fail";
+section[26] = "kill_sbow";
+section[27] = "kill_sbow_insane";
+section[28] = "kill_sbow_fail";
+section[29] = "kill_drown";
+section[30] = "kill_drown_insane";
+section[31] = "die_hunger";
+section[32] = "die_thirst";
+section[33] = "die_mine";
+section[34] = "die_mine_m";
+section[35] = "die_mine_p";
+section[36] = "die_trap";
+section[37] = "arena_escape_fail";
+section[38] = "suicide";
+section[39] = "wander";
+section[40] = "sleep";
+section[41] = "run";
+section[42] = "chase";
+section[43] = "hunt";
+section[44] = "search_water";
+section[45] = "search_food";
+section[46] = "get_food";
+section[47] = "get_wood";
+section[48] = "get_rope";
+section[49] = "get_stone";
+section[50] = "attack_unarmed";
+section[51] = "attack_wspear";
+section[52] = "attack_sspear";
+section[53] = "attack_wbow";
+section[54] = "attack_sbow";
+section[55] = "dya_kill";
+section[56] = "dya_attack";
+section[57] = "dya_live";
+section[58] = "shrink";
+
+sectionName[59] = "";
+sectionName[0] = "EAT";
+sectionName[1] = "DRINK";
+sectionName[2] = "BATHE";
+sectionName[3] = "MAKE WOODEN SPEAR";
+sectionName[4] = "MAKE WOODEN BOW";
+sectionName[5] = "MAKE MEDKIT";
+sectionName[6] = "MAKE TRAP";
+sectionName[7] = "USE MEDKIT";
+sectionName[8] = "SET TRAP";
+sectionName[9] = "PLACE MINE";
+sectionName[10] = "DISARM MINE";
+sectionName[11] = "GROUP UP";
+sectionName[12] = "END GROUP";
+sectionName[13] = "THINK";
+sectionName[14] = "THINK (RARE)";
+sectionName[15] = "KILL UNARMED";
+sectionName[16] = "KILL UNARMED (INSANE)";
+sectionName[17] = "KILL WOODEN SPEAR";
+sectionName[18] = "KILL WOODEN SPEAR (INSANE)";
+sectionName[19] = "KILL WOODEN SPEAR (FAIL)";
+sectionName[20] = "KILL STEEL SPEAR";
+sectionName[21] = "KILL STEEL SPEAR (INSANE)";
+sectionName[22] = "KILL STEEL SPEAR (FAIL)";
+sectionName[23] = "KILL WOODEN BOW";
+sectionName[24] = "KILL WOODEN BOW (INSANE)";
+sectionName[25] = "KILL WOODEN BOW (INSANE)";
+sectionName[26] = "KILL STEEL BOW";
+sectionName[27] = "KILL STEEL BOW (INSANE)";
+sectionName[28] = "KILL STEEL BOW (FAIL)";
+sectionName[29] = "KILL DROWN";
+sectionName[30] = "KILL DROWN (INSANE)";
+sectionName[31] = "DIE HUNGER";
+sectionName[32] = "DIE THIRST";
+sectionName[33] = "DIE MINE";
+sectionName[34] = "DIE ENEMY MINE";
+sectionName[35] = "DIE PLACING MINE";
+sectionName[36] = "DIE TRAP";
+sectionName[37] = "DIE ESCAPING ARENA";
+sectionName[38] = "SUICIDE (INSANE)";
+sectionName[39] = "WANDER";
+sectionName[40] = "SLEEP";
+sectionName[41] = "RUN";
+sectionName[42] = "CHASE";
+sectionName[43] = "HUNT (INSANE)";
+sectionName[44] = "SEARCH FOR WATER";
+sectionName[45] = "SEARCH FOR FOOD";
+sectionName[46] = "GET FOOD";
+sectionName[47] = "GET WOOD";
+sectionName[48] = "GET ROPE";
+sectionName[49] = "GET STONE";
+sectionName[50] = "ATTACK UNARMED";
+sectionName[51] = "ATTACK WOODEN SPEAR";
+sectionName[52] = "ATTACK STEEL SPEAR";
+sectionName[53] = "ATTACK WOODEN BOW";
+sectionName[54] = "ATTACK STEEL BOW";
+sectionName[55] = "DYA KILL";
+sectionName[56] = "DYA ATTACK";
+sectionName[57] = "DYA SURVIVE FALL";
+sectionName[58] = "DEATH BY ARENA SHRINKING";
+
+global.IDselected = 0;
+global.copyProtection = 0;
+
+command = 0;
+textList = 0;
+currentList = 0;
+toggleList = 0;
+
+array_from_update_file("DefaultText.ini");
+array_from_section();
+
+with(zui_main())
+{
+    with(zui_create(0, 0, obj_uiWindow))
+    {
+        zui_set_anchor(0,0);
+        zui_set_size(260, window_get_height());
+        wID = "Update List";
+        with(zui_create(0, 0, obj_uiWindowCaption))
+            caption = "Update Files (Toggle active)";
+            
+        with(zui_create(0, 24, obj_uiListbox))
+        {
+            zui_set_anchor(0,0);
+            zui_set_size(260, window_get_height()-64);
+            callback = textedit_ui;
+            draw_callback = tag_select_draw_ui;
+            type = 1;
+            listID = 0;
+            initialize_listbox(global.TEXTNAME);
+            sID = 0;
+            for(var i=length-1;i>=0; i--)
+            {
+                if(global.TEXTTOGGLE[i])
+                    selected[i] = 0;
+                else
+                    selected[i] = 1;
+            }
+            with(zui_create(0, 0, obj_uiListboxScroll)){}
+        }
+        with(zui_create(5, __height - 35, obj_uiButton))
+        {
+            zui_set_anchor(0,0);
+            zui_set_size(140, 30);
+            caption = "Delete Update File";
+            callback = textedit_ui;
+            type = 2;
+            bID = 1;
+        }
+        
+        with(zui_create(__width - 109, __height - 35, obj_uiButton)) 
+        {
+            zui_set_anchor(0,0);
+            zui_set_size(104, 30);
+            caption = "Go Back";
+            callback = textedit_ui;
+            bID = 0;
+        }
+        
+    }
+    create_window_textedit();
+}
+

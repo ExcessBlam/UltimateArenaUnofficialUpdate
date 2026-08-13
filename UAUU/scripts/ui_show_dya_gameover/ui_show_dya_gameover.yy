@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ui_show_dya_gameover",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ui_show_dya_gameover",
+  "parent":{
+    "name":"zui",
+    "path":"folders/Scripts/zui.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

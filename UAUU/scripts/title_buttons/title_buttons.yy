@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"title_buttons",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"title_buttons",
+  "parent":{
+    "name":"ui",
+    "path":"folders/Scripts/ui.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

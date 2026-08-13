@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"tag_draw_ui",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"tag_draw_ui",
+  "parent":{
+    "name":"ui",
+    "path":"folders/Scripts/ui.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

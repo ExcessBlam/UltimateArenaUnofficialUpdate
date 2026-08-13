@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"create_default_maps",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"create_default_maps",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

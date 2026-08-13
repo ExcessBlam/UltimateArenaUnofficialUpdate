@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"arena_fighter_ui",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"arena_fighter_ui",
+  "parent":{
+    "name":"ui",
+    "path":"folders/Scripts/ui.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

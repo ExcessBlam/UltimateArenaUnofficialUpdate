@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"search_ui",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"search_ui",
+  "parent":{
+    "name":"ui",
+    "path":"folders/Scripts/ui.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

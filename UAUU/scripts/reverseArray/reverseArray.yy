@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"reverseArray",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"reverseArray",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

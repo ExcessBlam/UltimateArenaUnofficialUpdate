@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"create_window_workshop1",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"create_window_workshop1",
+  "parent":{
+    "name":"windows",
+    "path":"folders/Scripts/ui/windows.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

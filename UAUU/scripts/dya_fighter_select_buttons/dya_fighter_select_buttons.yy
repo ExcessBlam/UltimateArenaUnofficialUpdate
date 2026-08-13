@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"dya_fighter_select_buttons",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"dya_fighter_select_buttons",
+  "parent":{
+    "name":"ui",
+    "path":"folders/Scripts/ui.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

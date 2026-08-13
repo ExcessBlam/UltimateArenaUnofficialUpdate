@@ -1,0 +1,75 @@
+/// @description This is the nice little rainbow thing in the background
+//it's much more preferable to a plain black
+
+bg_x = 0;
+bg_y = 0;
+hue = 0;
+
+image = choose(back_tile,back_tile2,back_tile3);
+
+// SNOW
+/*
+Sname = part_system_create();
+
+particle1 = part_type_create();
+part_type_sprite(particle1,spr_snow,0,0,0);
+part_type_size(particle1,.5,1.5,0,0);
+part_type_alpha2(particle1,1,0);
+part_type_speed(particle1,2,4,0,0);
+part_type_direction(particle1,265,280,0,1);
+part_type_orientation(particle1,0,360,0,10,1);
+part_type_blend(particle1,0);
+part_type_life(particle1,30,440);
+emitter1 = part_emitter_create(Sname);
+part_emitter_region(Sname,emitter1,0,window_get_width(),0,0,1,0);
+part_emitter_stream(Sname,emitter1,particle1,7);
+*/
+
+Sname = part_system_create()
+
+particle1 = part_type_create();
+part_type_shape(particle1,pt_shape_square);
+part_type_size(particle1,0.01,0.10,0,0.05);
+part_type_scale(particle1,1,1);
+part_type_color1(particle1,c_red);
+part_type_alpha3(particle1,1,1,0);
+part_type_speed(particle1,1.2,5.2,0,0);
+part_type_direction(particle1,250,290,0,20);
+part_type_orientation(particle1,0,359,4,10,1);
+part_type_blend(particle1,0);
+part_type_life(particle1,60,400);
+
+/*
+particle2 = part_type_create();
+part_type_shape(particle2,pt_shape_square);
+part_type_size(particle2,0.01,0.10,0,0.05);
+part_type_scale(particle2,1,1);
+part_type_color1(particle2,make_color_rgb(255,0,0));
+part_type_alpha3(particle2,1,1,0);
+part_type_speed(particle2,1.2,5.2,0,0);
+part_type_direction(particle2,250,290,0,20);
+part_type_orientation(particle2,0,359,4,10,1);
+part_type_blend(particle2,0);
+part_type_life(particle2,60,400); 
+*/
+
+emitter1 = part_emitter_create(Sname);
+part_emitter_region(Sname,emitter1,0,window_get_width(),0,0,1,0);
+part_emitter_stream(Sname,emitter1,particle1,5);
+/*
+
+emitter2 = part_emitter_create(Sname);
+part_emitter_region(Sname,emitter2,0,window_get_width(),0,0,1,0);
+part_emitter_stream(Sname,emitter2,particle2,3); 
+*/
+part_system_automatic_draw(Sname,0);
+
+for(var i = 0;i < 400;i++)
+    part_system_update(Sname);
+    
+
+
+
+
+/* */
+/*  */

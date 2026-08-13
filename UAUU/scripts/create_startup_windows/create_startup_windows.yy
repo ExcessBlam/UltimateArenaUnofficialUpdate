@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"create_startup_windows",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"create_startup_windows",
+  "parent":{
+    "name":"windows",
+    "path":"folders/Scripts/ui/windows.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_set_sample",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_set_sample",
+  "parent":{
+    "name":"DiamondSquare",
+    "path":"folders/Scripts/DiamondSquare.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

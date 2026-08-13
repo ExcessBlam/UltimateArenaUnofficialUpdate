@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"playDeathSound",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"playDeathSound",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
