@@ -1,3 +1,6 @@
+#UltimateArenaUnofficialUpdate (from 6.2)
+Using the source code from 6.2, we've patched several out-of-date functions, and fixed the shrink speed/slider. More updates to come.  This is a WIP right now.
+
 # ultimatearena
 A Hunger Games-like simulator game in which you throw people into an arena and watch them battle!
 
