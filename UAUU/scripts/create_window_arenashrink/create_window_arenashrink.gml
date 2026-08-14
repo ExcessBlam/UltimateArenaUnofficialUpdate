@@ -41,9 +41,19 @@ function create_window_arenashrink() {
 	        zui_set_size(168, 26);
 	        zui_set_anchor(0,0);
 	        callback = arena_ui;
-	        slID = 1;
-	        with(obj_arenaShrink)
-	            other.pos = 1 - (ticksUntilShrink / 300);
+			
+			slID = 1;
+
+			var min_ticks = 1;
+			var max_ticks = 30;
+
+			pos = clamp(
+			    1 - ((obj_arenaShrink.ticksUntilShrink - min_ticks) / (max_ticks - min_ticks)),
+			    0,
+			    1
+			);
+
+			value = pos;
 	    }
 	    with(zui_create(83,100,obj_uiLabel))
 	    {

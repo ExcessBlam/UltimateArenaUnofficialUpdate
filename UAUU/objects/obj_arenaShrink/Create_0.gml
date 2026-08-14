@@ -1,5 +1,5 @@
 radius = 300;
-ticksUntilShrink = 100;
+ticksUntilShrink = 20;
 ticks = 0;
 minSize = 10;
 alarm[0] = global.GAME_SPEED;

@@ -12,13 +12,17 @@
 
 if(pressed)
 {
-    var mouseloc = clamp(mouse_x-(__x+__parent.__x-__parent.__width/2),0,__width); 
-    //show_debug_message(string(mouseloc) + "," + string(__x+__parent.__x-__parent.__width/2) + "," + string(mouse_x));
-    cell.__x = mouseloc;
-    
-    value = 1 / __width * mouseloc;
-    if (callback >= 0)
-        script_execute(callback, id, value);
+	var track_left = __dx - __ax * __sx;
+	var mouseloc = clamp(global.__zui_mx - track_left, 0, __width);
+
+	cell.__x = mouseloc;
+	value = mouseloc / __width;
+
+	if (callback >= 0)
+	{
+	    script_execute(callback, id, value);
+	}
+
 }
 
 /* */

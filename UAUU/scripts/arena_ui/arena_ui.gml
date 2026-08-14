@@ -432,7 +432,14 @@ function arena_ui(argument0, argument1) {
 	        if(slID == 1) //Shrink Ticks
 	        {
 	            with(obj_arenaShrink)
-	                ticksUntilShrink = 301-round(300*argument1);
+	                {
+					    // Left = slow (30 ticks); right = fast (1 tick).
+					    ticksUntilShrink = 30 - round(29 * clamp(argument1, 0, 1));
+						show_debug_message(
+						    "SHRINK SLIDER: value=" + string(argument1)
+						    + " ticksUntilShrink=" + string(ticksUntilShrink)
+						);
+					}
 	        }
 	    }
 	}
