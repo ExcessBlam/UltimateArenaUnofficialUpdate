@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"update_m_create",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"update_m_create",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

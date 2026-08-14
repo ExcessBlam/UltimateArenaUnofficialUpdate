@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"zui_destroy",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"zui_destroy",
+  "parent":{
+    "name":"zui",
+    "path":"folders/Scripts/zui.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

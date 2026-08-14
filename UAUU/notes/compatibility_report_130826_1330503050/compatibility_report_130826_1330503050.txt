@@ -1,0 +1,655 @@
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_create\zui_create.gml
+Converted description /// @description zui_create(x,y,object,[depth])/// @param x
+/// @param y
+/// @param object
+/// @param [depth]
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_destroy\zui_destroy.gml
+Converted description /// @description zui_destroy()
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_add_child\zui_add_child.gml
+Converted description /// @description zui_add_child(id) */// @param id
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_remove_child\zui_remove_child.gml
+Converted description /// @description zui_remove_child(id) */// @param id
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_set_width\zui_set_width.gml
+Converted description /// @description zui_set_width(width)/// @param width
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_set_height\zui_set_height.gml
+Converted description /// @description zui_set_height(height)/// @param height
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_set_size\zui_set_size.gml
+Converted description /// @description zui_set_size(width,height)/// @param width
+/// @param height
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_set_scale\zui_set_scale.gml
+Converted description /// @description zui_set_scale(scalex,scaley)/// @param scalex
+/// @param scaley
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_set_position\zui_set_position.gml
+Converted description /// @description zui_set_position(x,y)/// @param x
+/// @param y
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_set_anchor\zui_set_anchor.gml
+Converted description /// @description zui_set_anchor(anchorx,anchory)/// @param anchorx
+/// @param anchory
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_set_enabled\zui_set_enabled.gml
+Converted description /// @description zui_set_enabled(visible)/// @param visible
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_set_depth\zui_set_depth.gml
+Converted description /// @description zui_set_enabled(visible)/// @param visible
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_get_x\zui_get_x.gml
+Converted description /// @description zui_get_x()
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_get_y\zui_get_y.gml
+Converted description /// @description zui_get_y()
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_get_width\zui_get_width.gml
+Converted description /// @description zui_get_width()
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_get_height\zui_get_height.gml
+Converted description /// @description zui_get_height()
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_get_parent\zui_get_parent.gml
+Converted description /// @description zui_get_parent()
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_update\zui_update.gml
+Converted description /// @description zui_update() *
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_get_hover\zui_get_hover.gml
+Converted description /// @description zui_get_hover()
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_x_child_compare\zui_x_child_compare.gml
+Converted description /// @description zui_x_child_compare(id0,id1) */// @param id0
+/// @param id1
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_x_child_swap\zui_x_child_swap.gml
+Converted description /// @description zui_x_child_swap(id0, id1) */// @param id0
+/// @param  id1
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_shared_qsort\zui_shared_qsort.gml
+Converted description /// @description zui_shared_qsort(left, right, compare, swap)/// @param left
+/// @param  right
+/// @param  compare
+/// @param  swap
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_update_begin\zui_update_begin.gml
+Converted description /// @description zui_update_begin() *
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_x_node_init\zui_x_node_init.gml
+Converted description /// @description zui_x_node_init() *
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\ui_lerp_filter\ui_lerp_filter.gml
+Converted description /// @description ui_lerp_filter(value,start,end)/// @param value
+/// @param start
+/// @param end
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\ui_draw_sprite_panel\ui_draw_sprite_panel.gml
+Converted description /// @description ui_draw_sprite_panel(sprite,subimg,border,x,y,width,height)/// @param sprite
+/// @param subimg
+/// @param border
+/// @param x
+/// @param y
+/// @param width
+/// @param height
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\ui_show_popup\ui_show_popup.gml
+Converted description /// @description ui_show_popup(caption)/// @param caption
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\ui_show_popup_crop\ui_show_popup_crop.gml
+Converted description /// @description ui_show_popup(caption)/// @param caption
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\ui_show_popup_textedit\ui_show_popup_textedit.gml
+Converted description /// @description ui_show_popup_textedit(caption)/// @param caption
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\ui_show_popup_credits\ui_show_popup_credits.gml
+Converted description /// @description ui_show_popup(caption)/// @param caption
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\ui_show_popup_editors\ui_show_popup_editors.gml
+Converted description /// @description ui_show_popup(caption)/// @param caption
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\ui_show_pause\ui_show_pause.gml
+Converted description /// @description ui_show_pause();
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\ui_show_dya_gameover\ui_show_dya_gameover.gml
+Converted description /// @description ui_show_pause();
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_draw\zui_draw.gml
+Converted description /// @description zui_draw() *
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\zui_set_visible\zui_set_visible.gml
+Converted description /// @description zui_set_visible(visible)/// @param visible
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\field_draw\field_draw.gml
+String not found: ConversionLog_ConvertedString 14 'gl' "gl"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\dif\dif.gml
+Converted description /// @description dif(val1,val2);/// @param val1
+/// @param val2
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\update_create\update_create.gml
+Converted description /// @description update_create(text,ID1,Dead)/// @param text
+/// @param ID1
+/// @param Dead
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\update_m_create\update_m_create.gml
+Converted description /// @description update_m_create(text,ID1,ID2,ID3,ID4,Dead)/// @param text
+/// @param ID1
+/// @param ID2
+/// @param ID3
+/// @param ID4
+/// @param Dead
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\draw_text_wrap\draw_text_wrap.gml
+Converted description /// @description draw_text_wrap(x,y,str,pos,show)/// @param x
+/// @param y
+/// @param str
+/// @param pos
+/// @param show
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\draw_statbars\draw_statbars.gml
+Converted description /// @description draw_statbars(p1,p2,p3,p4,status)/// @param p1
+/// @param p2
+/// @param p3
+/// @param p4
+/// @param status
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\ai_command\ai_command.gml
+Converted description /// @description ai_command(command);/// @param command
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\ai_get_command\ai_get_command.gml
+Converted description /// @description ai_get_command()
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\ai_submit_command\ai_submit_command.gml
+Converted description /// @description ai_submit_command(command,probability)/// @param command
+/// @param probability
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\update_get_text\update_get_text.gml
+Converted description /// @description update_get_text(state,ID1);/// @param state
+/// @param ID1
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\update_get_event_text\update_get_event_text.gml
+Converted description /// @description update_get_event_text(state,ID1);/// @param state
+/// @param ID1
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\update_get_multichar_text\update_get_multichar_text.gml
+Converted description /// @description update_get_multichar_text(state,ID1,ID2,...);/// @param state
+/// @param ID1
+/// @param ID2
+/// @param ...
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\scr_generate_map\scr_generate_map.gml
+Converted description /// @description scr_generate_map(width,height,featuresize,waterlevel,mountainlevel,beachsize,seamless)/// @param width
+/// @param height
+/// @param featuresize
+/// @param waterlevel
+/// @param mountainlevel
+/// @param beachsize
+/// @param seamless
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\string_extract\string_extract.gml
+Converted description /// @description string_extract(str,sep,index)/// @param str
+/// @param sep
+/// @param index
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\arena_ui\arena_ui.gml
+Converted description /// @description arena_ui(id)/// @param id
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\dya_ui\dya_ui.gml
+Converted description /// @description dya_ui(id)/// @param id
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\title_buttons\title_buttons.gml
+Converted description /// @description title_buttons(id)/// @param id
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\fighter_list_ui\fighter_list_ui.gml
+Converted description /// @description fighter_list_ui
+String not found: ConversionLog_ConvertedString 13 " - Fighter \#" " - Fighter \\#"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\tag_ui\tag_ui.gml
+Converted description /// @description tag_ui(id)/// @param id
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\search_ui\search_ui.gml
+Converted description /// @description search_ui(searchstring)/// @param searchstring
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\map_ui\map_ui.gml
+Converted description /// @description map_ui(id)/// @param id
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\fighter_select_buttons\fighter_select_buttons.gml
+Converted description /// @description fighter_select_buttons(id)/// @param id
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\dya_fighter_select_buttons\dya_fighter_select_buttons.gml
+Converted description /// @description fighter_select_buttons(id)/// @param id
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\arena_fighter_ui\arena_fighter_ui.gml
+Converted description /// @description arena_fighter_ui(id)/// @param id
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\selection_ui\selection_ui.gml
+Converted description /// @description selection_ui(id)/// @param id
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\charedit_ui\charedit_ui.gml
+Converted description /// @description charedit_ui(id)/// @param id
+String not found: ConversionLog_ConvertedString 157 '/' "/"
+String not found: ConversionLog_ConvertedString 157 ' Tags' " Tags"
+String not found: ConversionLog_ConvertedString 172 '/' "/"
+String not found: ConversionLog_ConvertedString 172 ' Tags' " Tags"
+String not found: ConversionLog_ConvertedString 271 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 271 "\" "\\"
+String not found: ConversionLog_ConvertedString 350 ',' ","
+String not found: ConversionLog_ConvertedString 374 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 374 "\default_f.png" "\\default_f.png"
+String not found: ConversionLog_ConvertedString 376 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 376 "\default_b.png" "\\default_b.png"
+String not found: ConversionLog_ConvertedString 378 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 378 "\default_l.png" "\\default_l.png"
+String not found: ConversionLog_ConvertedString 386 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 386 "\" "\\"
+String not found: ConversionLog_ConvertedString 398 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 398 "\" "\\"
+String not found: ConversionLog_ConvertedString 402 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 402 "\" "\\"
+String not found: ConversionLog_ConvertedString 473 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 590 '/' "/"
+String not found: ConversionLog_ConvertedString 590 ' Tags' " Tags"
+String not found: ConversionLog_ConvertedString 634 '/' "/"
+String not found: ConversionLog_ConvertedString 634 ' Tags' " Tags"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\eventedit_ui\eventedit_ui.gml
+Converted description /// @description eventedit_ui(id)/// @param id
+String not found: ConversionLog_ConvertedString 105 "events\" "events\\"
+String not found: ConversionLog_ConvertedString 129 "events\" "events\\"
+String not found: ConversionLog_ConvertedString 129 "\" "\\"
+String not found: ConversionLog_ConvertedString 152 "events\" "events\\"
+String not found: ConversionLog_ConvertedString 152 "\" "\\"
+String not found: ConversionLog_ConvertedString 183 "events\" "events\\"
+String not found: ConversionLog_ConvertedString 183 "\" "\\"
+String not found: ConversionLog_ConvertedString 184 "events\" "events\\"
+String not found: ConversionLog_ConvertedString 184 "\" "\\"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\mapedit_ui\mapedit_ui.gml
+Converted description /// @description mapedit_ui(id)/// @param id
+String not found: ConversionLog_ConvertedString 63 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 63 "\height.png" "\\height.png"
+String not found: ConversionLog_ConvertedString 65 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 65 "\height.png" "\\height.png"
+String not found: ConversionLog_ConvertedString 85 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 85 "\color.png" "\\color.png"
+String not found: ConversionLog_ConvertedString 87 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 87 "\color.png" "\\color.png"
+String not found: ConversionLog_ConvertedString 159 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 212 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 212 '\' "\\"
+String not found: ConversionLog_ConvertedString 212 '.ini' ".ini"
+String not found: ConversionLog_ConvertedString 213 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 213 '\height.png' "\\height.png"
+String not found: ConversionLog_ConvertedString 214 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 214 '\height.png' "\\height.png"
+String not found: ConversionLog_ConvertedString 219 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 219 '\color.png' "\\color.png"
+String not found: ConversionLog_ConvertedString 224 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 224 '\color.png' "\\color.png"
+String not found: ConversionLog_ConvertedString 239 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 239 '\' "\\"
+String not found: ConversionLog_ConvertedString 239 '.ini' ".ini"
+String not found: ConversionLog_ConvertedString 274 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 274 '\color.png' "\\color.png"
+String not found: ConversionLog_ConvertedString 275 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 275 '\color.png' "\\color.png"
+String not found: ConversionLog_ConvertedString 277 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 277 "\" "\\"
+String not found: ConversionLog_ConvertedString 279 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 279 "\" "\\"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\textedit_ui\textedit_ui.gml
+Converted description /// @description textedit_ui(id)/// @param id
+String not found: ConversionLog_ConvertedString 271 "texts\" "texts\\"
+String not found: ConversionLog_ConvertedString 271 "\" "\\"
+String not found: ConversionLog_ConvertedString 276 "texts\" "texts\\"
+String not found: ConversionLog_ConvertedString 276 "\" "\\"
+String not found: ConversionLog_ConvertedString 292 "texts\" "texts\\"
+String not found: ConversionLog_ConvertedString 292 "\" "\\"
+String not found: ConversionLog_ConvertedString 293 "texts\" "texts\\"
+String not found: ConversionLog_ConvertedString 293 "\" "\\"
+String not found: ConversionLog_ConvertedString 309 "texts\" "texts\\"
+String not found: ConversionLog_ConvertedString 309 "\" "\\"
+String not found: ConversionLog_ConvertedString 313 "texts\" "texts\\"
+String not found: ConversionLog_ConvertedString 313 "\" "\\"
+String not found: ConversionLog_ConvertedString 328 "texts\" "texts\\"
+String not found: ConversionLog_ConvertedString 328 "\" "\\"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\evselect_ui\evselect_ui.gml
+Converted description /// @description evselect_ui()
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\create_window_fighter\create_window_fighter.gml
+Converted description /// @description create_window_fighter(fighterID)/// @param fighterID
+String not found: ConversionLog_ConvertedString 16 " - Fighter \#" " - Fighter \\#"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\string_parse_number\string_parse_number.gml
+Converted description /// @description  string_parse_number(str,token,ignore)/// @param str
+/// @param token
+/// @param ignore
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\initialize_listbox\initialize_listbox.gml
+Converted description /// @description initialize_listbox(list,min,max)/// @param list
+/// @param min
+/// @param max
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\reverseArray\reverseArray.gml
+Converted description /// @description reverseArray(array)/// @param array
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\string_parse\string_parse.gml
+Converted description /// @description  string_parse(str,token,ignore)/// @param str
+/// @param token
+/// @param ignore
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\string_rtrim\string_rtrim.gml
+Converted description /// @description  string_rtrim(str)/// @param str
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\add_default_characters\add_default_characters.gml
+String not found: ConversionLog_ConvertedString 74 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 76 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 78 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 78 "\" "\\"
+String not found: ConversionLog_ConvertedString 87 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 87 "\" "\\"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\add_default_events\add_default_events.gml
+String not found: ConversionLog_ConvertedString 66 "events\" "events\\"
+String not found: ConversionLog_ConvertedString 66 "\" "\\"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\add_default_maps\add_default_maps.gml
+String not found: ConversionLog_ConvertedString 13 "maps\Default Map " "maps\\Default Map "
+String not found: ConversionLog_ConvertedString 14 "maps\Default Map " "maps\\Default Map "
+String not found: ConversionLog_ConvertedString 14 "\Default Map " "\\Default Map "
+String not found: ConversionLog_ConvertedString 21 "maps\Default Map " "maps\\Default Map "
+String not found: ConversionLog_ConvertedString 21 "\Default Map " "\\Default Map "
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\create_default_maps\create_default_maps.gml
+Converted description /// @description create_default_maps(width,height,featuresize,waterlevel,mountainlevel,beachsize,seamless)/// @param width
+/// @param height
+/// @param featuresize
+/// @param waterlevel
+/// @param mountainlevel
+/// @param beachsize
+/// @param seamless
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\initialize_directory\initialize_directory.gml
+Converted description /// @description initialize_directories(directory)/// @param directory
+String not found: ConversionLog_ConvertedString 7 "\*" "\\*"
+String not found: ConversionLog_ConvertedString 9 "\" "\\"
+String not found: ConversionLog_ConvertedString 19 "\" "\\"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\initialize_files\initialize_files.gml
+Converted description /// @description initialize_directories(directory)/// @param directory
+String not found: ConversionLog_ConvertedString 7 "\*" "\\*"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\initialize_characters\initialize_characters.gml
+String not found: ConversionLog_ConvertedString 24 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 24 "\" "\\"
+String not found: ConversionLog_ConvertedString 42 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 42 "\" "\\"
+String not found: ConversionLog_ConvertedString 50 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 50 "\" "\\"
+String not found: ConversionLog_ConvertedString 52 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 52 "\" "\\"
+String not found: ConversionLog_ConvertedString 57 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 57 "\" "\\"
+String not found: ConversionLog_ConvertedString 64 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 64 "\" "\\"
+String not found: ConversionLog_ConvertedString 66 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 66 "\" "\\"
+String not found: ConversionLog_ConvertedString 104 "\*.ini" "\\*.ini"
+String not found: ConversionLog_ConvertedString 107 "\" "\\"
+String not found: ConversionLog_ConvertedString 108 "\" "\\"
+String not found: ConversionLog_ConvertedString 113 "\" "\\"
+String not found: ConversionLog_ConvertedString 129 "\" "\\"
+String not found: ConversionLog_ConvertedString 138 "\" "\\"
+String not found: ConversionLog_ConvertedString 140 "\" "\\"
+String not found: ConversionLog_ConvertedString 145 "\" "\\"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\initialize_events\initialize_events.gml
+String not found: ConversionLog_ConvertedString 11 "events\" "events\\"
+String not found: ConversionLog_ConvertedString 11 "\" "\\"
+String not found: ConversionLog_ConvertedString 32 "\*.ini" "\\*.ini"
+String not found: ConversionLog_ConvertedString 35 "\" "\\"
+String not found: ConversionLog_ConvertedString 36 "\" "\\"
+String not found: ConversionLog_ConvertedString 41 "\" "\\"
+String not found: ConversionLog_ConvertedString 50 "\" "\\"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\initialize_maps\initialize_maps.gml
+String not found: ConversionLog_ConvertedString 7 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 7 "\" "\\"
+String not found: ConversionLog_ConvertedString 20 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 20 "\" "\\"
+String not found: ConversionLog_ConvertedString 21 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 21 "\" "\\"
+String not found: ConversionLog_ConvertedString 22 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 22 "\" "\\"
+String not found: ConversionLog_ConvertedString 28 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 28 "\height.png" "\\height.png"
+String not found: ConversionLog_ConvertedString 29 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 29 "\color.png" "\\color.png"
+String not found: ConversionLog_ConvertedString 46 "\*.ini" "\\*.ini"
+String not found: ConversionLog_ConvertedString 49 "\" "\\"
+String not found: ConversionLog_ConvertedString 50 "\" "\\"
+String not found: ConversionLog_ConvertedString 55 "\" "\\"
+String not found: ConversionLog_ConvertedString 64 "\" "\\"
+String not found: ConversionLog_ConvertedString 69 "\" "\\"
+String not found: ConversionLog_ConvertedString 70 "\" "\\"
+String not found: ConversionLog_ConvertedString 70 "\overlay.png" "\\overlay.png"
+String not found: ConversionLog_ConvertedString 71 "\overlay.png" "\\overlay.png"
+String not found: ConversionLog_ConvertedString 77 "\height.png" "\\height.png"
+String not found: ConversionLog_ConvertedString 78 "\color.png" "\\color.png"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\initialize_texts\initialize_texts.gml
+String not found: ConversionLog_ConvertedString 19 "texts\" "texts\\"
+String not found: ConversionLog_ConvertedString 19 "\" "\\"
+String not found: ConversionLog_ConvertedString 41 "\*.ini" "\\*.ini"
+String not found: ConversionLog_ConvertedString 44 "\" "\\"
+String not found: ConversionLog_ConvertedString 45 "\" "\\"
+String not found: ConversionLog_ConvertedString 49 "\" "\\"
+String not found: ConversionLog_ConvertedString 58 "\" "\\"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\draw_hover_stats\draw_hover_stats.gml
+Converted description /// @description draw_hover_stats(fighter)/// @param fighter
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\delete_tag\delete_tag.gml
+Converted description /// @description delete_tag(tag id);/// @param tag id
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\string_to_color\string_to_color.gml
+Converted description /// @description string_to_color(string)/// @param string
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\load_game\load_game.gml
+Converted description /// @description load_game(fname);/// @param fname
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\draw_circle_center\draw_circle_center.gml
+Converted description /// @description draw_circle_center(x,y,radius,color);/// @param x
+/// @param y
+/// @param radius
+/// @param color
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\array_from_update_file\array_from_update_file.gml
+Converted description /// @description array_from_update_file(file);/// @param file
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\array_from_section\array_from_section.gml
+Converted description /// @description array_from_section();
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\array_to_section\array_to_section.gml
+Converted description /// @description array_to_section();
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\smooth_approach\smooth_approach.gml
+Converted description /// @description smooth_approach(current, target, speed[0-1])/// @param current
+/// @param  target
+/// @param  speed[0-1]
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\date_timestamp\date_timestamp.gml
+Converted description /// @description date_timestamp(timestamp)/// @param timestamp
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\workshop_add_created_item\workshop_add_created_item.gml
+Converted description /// @description workshop_add_created_item(workshop_id)/// @param workshop_id
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\add_commas\add_commas.gml
+Converted description /// @description add_commas(integer, separation); /// @param integer
+/// @param  separation
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\initialize_sprites\initialize_sprites.gml
+Converted description /// @description initialize_sprites(ind,path)/// @param ind
+/// @param path
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\scripts\color_randomize\color_randomize.gml
+Converted description /// @description color_randomize(color,intensity)/// @param color
+/// @param intensity
+
+GameMaker Studio 1 font texture has been backed up at C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\fonts\font0\font0.gms1.png
+GameMaker Studio 1 font texture has been backed up at C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\fonts\font3\font3.gms1.png
+GameMaker Studio 1 font texture has been backed up at C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\fonts\font4\font4.gms1.png
+GameMaker Studio 1 font texture has been backed up at C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\fonts\font_board\font_board.gms1.png
+GameMaker Studio 1 font texture has been backed up at C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\fonts\fnt_headline\fnt_headline.gms1.png
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\objects\obj_setup\Create_0.gml
+String not found: ConversionLog_ConvertedString 63 "characters\*.ini" "characters\\*.ini"
+String not found: ConversionLog_ConvertedString 67 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 81 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 82 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 86 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 88 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 88 "\" "\\"
+String not found: ConversionLog_ConvertedString 91 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 91 "\" "\\"
+String not found: ConversionLog_ConvertedString 100 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 107 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 121 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 122 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 126 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 128 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 128 "\" "\\"
+String not found: ConversionLog_ConvertedString 131 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 131 "\" "\\"
+String not found: ConversionLog_ConvertedString 140 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 159 "events\*.ini" "events\\*.ini"
+String not found: ConversionLog_ConvertedString 163 "events\" "events\\"
+String not found: ConversionLog_ConvertedString 176 "events\" "events\\"
+String not found: ConversionLog_ConvertedString 178 "events\" "events\\"
+String not found: ConversionLog_ConvertedString 178 "\" "\\"
+String not found: ConversionLog_ConvertedString 187 "events\" "events\\"
+String not found: ConversionLog_ConvertedString 194 "events\" "events\\"
+String not found: ConversionLog_ConvertedString 207 "events\" "events\\"
+String not found: ConversionLog_ConvertedString 209 "events\" "events\\"
+String not found: ConversionLog_ConvertedString 209 "\" "\\"
+String not found: ConversionLog_ConvertedString 218 "events\" "events\\"
+String not found: ConversionLog_ConvertedString 297 "soundtrack\" "soundtrack\\"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\objects\obj_setup\Alarm_1.gml
+Converted description /// @description scaling fix
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\objects\obj_setup\Other_69.gml
+String not found: ConversionLog_ConvertedString 52 "events\" "events\\"
+String not found: ConversionLog_ConvertedString 52 "\" "\\"
+String not found: ConversionLog_ConvertedString 67 "events\" "events\\"
+String not found: ConversionLog_ConvertedString 67 "\" "\\"
+String not found: ConversionLog_ConvertedString 68 "events\" "events\\"
+String not found: ConversionLog_ConvertedString 68 "\" "\\"
+String not found: ConversionLog_ConvertedString 76 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 76 "\" "\\"
+String not found: ConversionLog_ConvertedString 92 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 92 '\' "\\"
+String not found: ConversionLog_ConvertedString 92 'overlay.png' "overlay.png"
+String not found: ConversionLog_ConvertedString 93 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 93 '\' "\\"
+String not found: ConversionLog_ConvertedString 93 'overlay.png' "overlay.png"
+String not found: ConversionLog_ConvertedString 95 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 95 "\" "\\"
+String not found: ConversionLog_ConvertedString 97 "maps\" "maps\\"
+String not found: ConversionLog_ConvertedString 97 "\" "\\"
+String not found: ConversionLog_ConvertedString 105 "texts\" "texts\\"
+String not found: ConversionLog_ConvertedString 105 "\" "\\"
+String not found: ConversionLog_ConvertedString 114 "texts\" "texts\\"
+String not found: ConversionLog_ConvertedString 114 "\" "\\"
+String not found: ConversionLog_ConvertedString 119 "texts\" "texts\\"
+String not found: ConversionLog_ConvertedString 119 "\" "\\"
+String not found: ConversionLog_ConvertedString 134 "texts\" "texts\\"
+String not found: ConversionLog_ConvertedString 134 "\" "\\"
+String not found: ConversionLog_ConvertedString 135 "texts\" "texts\\"
+String not found: ConversionLog_ConvertedString 135 "\" "\\"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\objects\obj_setup\Other_10.gml
+Converted description /// @description Character Upload
+String not found: ConversionLog_ConvertedString 21 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 21 "\" "\\"
+String not found: ConversionLog_ConvertedString 37 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 37 "\" "\\"
+String not found: ConversionLog_ConvertedString 38 "characters\" "characters\\"
+String not found: ConversionLog_ConvertedString 38 "\" "\\"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\objects\obj_backgroundAnimation\Create_0.gml
+Converted description /// @description This is the nice little rainbow thing in the background
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\objects\obj_backgroundAnimation\Alarm_0.gml
+Converted description /// @description emitter reset
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\objects\obj_mapEditor\Step_0.gml
+Converted description /// @description Map Editing
+String not found: ConversionLog_ConvertedString 10 ',' ","
+String not found: ConversionLog_ConvertedString 10 ',' ","
+String not found: ConversionLog_ConvertedString 10 ',' ","
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\objects\obj_winScreen\Step_0.gml
+String not found: ConversionLog_ConvertedString 4 'R' "R"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\objects\obj_hoverStats\Mouse_56.gml
+String not found: ConversionLog_ConvertedString 34 " - Fighter \#" " - Fighter \\#"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\objects\obj_arenaController\Create_0.gml
+Converted description /// @description Create Map
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\objects\obj_arenaController\Draw_64.gml
+String not found: ConversionLog_ConvertedString 8 "GAME \#" "GAME \\#"
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\objects\obj_uiMain\Alarm_0.gml
+Converted description /// @description startup
+
+Converting GML script: C:\UAUU\UltimateArenaUnofficialUpdate\Ultimate Arena.gmx\mvc\objects\obj_dya\Create_0.gml
+Converted description /// @description Create Map
+
+Detected a Windows Steam App ID: The Steam App ID is now in one place - Main Options, please ensure it is correct
+Missing audiogroup for sound: 'snd_notification' - setting to default audio group
+Missing audiogroup for sound: 'snd_blip' - setting to default audio group
+Missing audiogroup for sound: 'snd_outdoor_ambient' - setting to default audio group
+Missing audiogroup for sound: 'snd_outdoor_ambient2' - setting to default audio group
+Missing audiogroup for sound: 'snd_landmine_detonation' - setting to default audio group
+Missing audiogroup for sound: 'snd_event_notification' - setting to default audio group
+Game speed set to 60
+Added compatibility script 'background\background_assign.gml'
+Added compatibility script 'background\background_create_from_surface.gml'
+Added compatibility script 'background\background_delete.gml'
+Added compatibility script 'background\background_exists.gml'
+Added compatibility script 'background\background_get_width.gml'
+Added compatibility script 'background\draw_background.gml'
+Added compatibility script 'background\draw_background_ext.gml'
+Added compatibility script 'background\draw_background_tiled.gml'
+Added compatibility script 'd3d\d3d_end.gml'
+Added compatibility script 'd3d\d3d_set_fog.gml'
+Added compatibility script 'd3d\d3d_set_projection.gml'
+Added compatibility script 'd3d\d3d_set_projection_ortho.gml'
+Added compatibility script 'd3d\d3d_set_zwriteenable.gml'
+Added compatibility script 'd3d\d3d_start.gml'
+Added compatibility script 'd3d\d3d_transform_add_scaling.gml'
+Added compatibility script 'd3d\d3d_transform_add_translation.gml'
+Added compatibility script 'd3d\d3d_transform_set_identity.gml'
+Added compatibility script 'd3d\d3d_transform_set_rotation_z.gml'
+Added compatibility script 'd3d\d3d_transform_set_translation.gml'
+Added compatibility script 'd3d\d3d_transform_stack_pop.gml'
+Added compatibility script 'd3d\d3d_transform_stack_push.gml'
+Added compatibility script 'draw\draw_set_alpha_test.gml'
+Added compatibility script 'draw\draw_set_alpha_test_ref_value.gml'
+Added compatibility script 'draw\draw_set_blend_mode.gml'
+Added compatibility script 'draw\draw_set_color_write_enable.gml'
+Added compatibility script 'draw\draw_set_colour_write_enable.gml'
+Added compatibility script 'instance\instance_create.gml'
+Added compatibility script 'object\object_get_depth.gml'
+Added compatibility script 'texture\texture_set_interpolation.gml'
+Added compatibility script 'background\__init_background.gml'
+Added compatibility script 'd3d\__init_d3d.gml'
+Added compatibility script '__init_global.gml'
+Added compatibility script '__global_object_depths.gml'

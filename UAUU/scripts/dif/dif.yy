@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"dif",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"dif",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

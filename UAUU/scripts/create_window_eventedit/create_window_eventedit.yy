@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"create_window_eventedit",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"create_window_eventedit",
+  "parent":{
+    "name":"windows",
+    "path":"folders/Scripts/ui/windows.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

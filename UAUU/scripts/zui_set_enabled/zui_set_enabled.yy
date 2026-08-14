@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"zui_set_enabled",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"zui_set_enabled",
+  "parent":{
+    "name":"zui",
+    "path":"folders/Scripts/zui.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

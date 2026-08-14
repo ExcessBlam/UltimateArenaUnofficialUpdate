@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"zui_shared_qsort",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"zui_shared_qsort",
+  "parent":{
+    "name":"zui",
+    "path":"folders/Scripts/zui.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

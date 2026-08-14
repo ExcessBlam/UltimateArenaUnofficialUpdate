@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"update_get_event_text",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"update_get_event_text",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"add_default_characters",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"add_default_characters",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
